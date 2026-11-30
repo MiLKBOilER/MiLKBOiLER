@@ -28,15 +28,4 @@
   dandys world, neon white(game), machine girl, femtanyl, lapfox, 4lung, mailpup, gynx, ginger snaps, a clockwork orange, tantrum 2015(do NOT watch), suicide dolls 1999, mother 2009, werewolves, horror, art/drawing
 </details>
 <img width="2000" height="300" alt="tumblr_14a84bd8ad1ce8bd367ec2d5175eb9a5_de5f9ae9_2048" src="https://github.com/user-attachments/assets/81581f77-c1cc-46a8-bc1a-896c50b88da7" />
-<p align="center">
-  <img src="assets/moonlit-sea.gif" alt="Moonlit Sea, animated ASCII art" width="720">
-</p>
-
-<h1 align="center">my-project</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/github/license/you/my-project" alt="License">
-  <img src="https://img.shields.io/github/stars/you/my-project" alt="Stars">
-</p>
-
-<p align="center">A tiny tool that does one thing well.</p>
+[atabook!](https://sourdreams.atabook.org/)
