@@ -17,3 +17,8 @@
 <summary>f/o list ! doubles dni </summary>
   gourdy, twisted astro, neon green from the game neon white, ron animal hospital, glisten, dessa, berry beast sprout, jeff the killer
 </details>
+
+<details>
+<summary>kin list ! doubles dni </summary>
+  looey, pro-chan, party noob, shadow the hedgehog, yanineko/chainsmoker cat, johnny hotel transylvania,bakugo katsuki, brigitte ginger snaps
+</details>
