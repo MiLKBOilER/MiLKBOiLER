@@ -14,6 +14,6 @@
 <img width="2000" height="130" alt="tumblr_ee6e3c9e6667ec97660352c20d56bcba_27ac90d9_2048" src="https://github.com/user-attachments/assets/09119038-504a-43c4-8372-2d706a318a7c" />
 
 <details>
-<summary>info!☆</summary>
-wip
+<summary>f/o list ! doubles dni </summary>
+  gourdy, twisted astro, neon green from the game neon white, ron animal hospital, glisten, dessa, berry beast sprout, jeff the killer
 </details>
