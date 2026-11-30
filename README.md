@@ -22,3 +22,8 @@
 <summary>kin list ! doubles dni </summary>
   looey, pro-chan, party noob, shadow the hedgehog, yanineko/chainsmoker cat, johnny hotel transylvania,bakugo katsuki, brigitte ginger snaps
 </details>
+
+<details>
+<summary> interests/hobbies </summary>
+  dandys world, neon white(game), machine girl, femtanyl, lapfox, 4lung, mailpup, gynx, ginger snaps, a clockwork orange, tantrum 2015(do NOT watch), suicide dolls 1999, mother 2009, werewolves, horror, art/drawing
+</details>
