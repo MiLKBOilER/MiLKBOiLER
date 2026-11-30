@@ -5,3 +5,8 @@
 <img width="900" height="900" alt="900" src="https://github.com/user-attachments/assets/03c89e43-ddb1-4cd1-b286-4e0630e0d0ca" />
 </p>
 <img width="2000" height="100" alt="tumblr_aab55b4b88c8680a2ce19e612fc56018_70d0c2d9_400" src="https://github.com/user-attachments/assets/c4397fc3-92ed-4a20-9f0b-b3618ae946a3" />
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=224eb4&interchange=false&profanity=false&hide_remaster=false&bar_color=847cfe&bar_color_cover=false">
+  </a>
+</p>
