@@ -18,5 +18,5 @@
 </p>
 
 <p align="center">
-<img width="150" height="20" alt="tumblr_0f346f47669edb6eac610e1a2ba92d91_02b8f775_250" src="https://github.com/user-attachments/assets/2a697dda-f4db-4404-834a-bd766e21c42b" />
+<img width="2000" height="2000" alt="tumblr_0f346f47669edb6eac610e1a2ba92d91_02b8f775_250" src="https://github.com/user-attachments/assets/2a697dda-f4db-4404-834a-bd766e21c42b" />
 </p>
