@@ -7,6 +7,5 @@
 <img width="200" height="100" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
 </p>
 
-<p align="center">
 <img width="500" height="500" alt="13529461_c7959" src="https://github.com/user-attachments/assets/561aca34-fe6f-4c0c-a63e-05ab71331c4d" />
-</p>
+
