@@ -6,5 +6,9 @@
 <p align="center">
 <img width="88" height="31" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
 </p>
-<img width="363" height="500" alt="2528475_195cf" src="https://github.com/user-attachments/assets/51671771-bfa8-4371-8d68-e5514fb56273" />
-<img width="150" height="20" alt="tumblr_0f346f47669edb6eac610e1a2ba92d91_02b8f775_250" src="https://github.com/user-attachments/assets/85aee9fb-7d17-49ab-8636-00aaa4c32e66" />
+<p align="center">
+img width="363" height="500" alt="2528475_195cf" src="https://github.com/user-attachments/assets/51671771-bfa8-4371-8d68-e5514fb56273" />
+</p>
+<p align="center">
+  <img width="150" height="20" alt="tumblr_0f346f47669edb6eac610e1a2ba92d91_02b8f775_250" src="https://github.com/user-attachments/assets/85aee9fb-7d17-49ab-8636-00aaa4c32e66" />
+</p>
