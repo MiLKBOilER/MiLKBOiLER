@@ -4,5 +4,5 @@
 
 <img width="2000" height="230" alt="4lung - @kittywuvzpizza" src="https://github.com/user-attachments/assets/e0cef981-3c48-4ca2-b954-7590d79f7934" />
 <p align="center">
-<img width="100" height="100" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
+<img width="200" height="100" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
 </p>
