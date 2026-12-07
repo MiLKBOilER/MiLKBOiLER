@@ -4,7 +4,9 @@
 
 <img width="2000" height="230" alt="4lung - @kittywuvzpizza" src="https://github.com/user-attachments/assets/e0cef981-3c48-4ca2-b954-7590d79f7934" />
 <p align="center">
-<img width="200" height="100" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
+<img width="2000" height="412" alt="20487" src="https://github.com/user-attachments/assets/d5a95142-3966-43ae-a001-57e06cec943a" />
+
+  <img width="200" height="100" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
 </p>
 <img width="150" height="20" alt="blinkiesCafe-jJ" src="https://github.com/user-attachments/assets/40c7af5a-ae8e-4d64-ab32-f4d754dd0a81" />
 <img width="150" height="20" alt="tumblr_0f346f47669edb6eac610e1a2ba92d91_02b8f775_250 (1)" src="https://github.com/user-attachments/assets/d0691082-e892-45b3-b2c7-6b4463daed7a" />
