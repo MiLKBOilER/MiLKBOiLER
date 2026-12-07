@@ -7,14 +7,14 @@
 <img width="88" height="31" alt="2666987_e7b35" src="https://github.com/user-attachments/assets/5c6f65a6-988b-414e-9680-83b1d700d007" />
 </p>
 <p align="left">
-<img width="500" height="500" alt="2827889_ccdbc" src="https://github.com/user-attachments/assets/7597097d-d0cb-49a3-b0af-369004ed22e3" />
+<img width="100" height="100" alt="2827889_ccdbc" src="https://github.com/user-attachments/assets/7597097d-d0cb-49a3-b0af-369004ed22e3" />
 </p>
 
 <p align="center">
 <img width="363" height="500" alt="2528475_195cf" src="https://github.com/user-attachments/assets/38b47b86-00e3-42eb-ab34-b9b8efdf0d68" />
 </p>
 <p align="right">
-<img width="500" height="500" alt="2625500_d4948" src="https://github.com/user-attachments/assets/bf28bd30-31be-4522-85a7-c59ae2b6bd95" />
+<img width="100" height="100" alt="2625500_d4948" src="https://github.com/user-attachments/assets/bf28bd30-31be-4522-85a7-c59ae2b6bd95" />
 </p>
 
 <p align="center">
