@@ -28,5 +28,5 @@
 <img width="150" height="20" alt="tumblr_f8fe0585ff68969c35c9aafc0164306b_6b017060_500" src="https://github.com/user-attachments/assets/5ccc0706-98e7-4e72-a57c-4984a0b7abee" />
 <img width="150" height="20" alt="tumblr_078a4e172d9a4c5ca9f84d346fca929f_8035b387_250" src="https://github.com/user-attachments/assets/7c95046b-9400-4d85-b521-0c63f0b91c3d" />
 <img width="150" height="20" alt="tumblr_ce72f95162a80d522f7f229ab158f8ed_a6518a52_250" src="https://github.com/user-attachments/assets/ae46f1fb-7d00-42d2-a2b4-1fa18877c522" />
-<img width="1644" height="88" alt="tumblr_b9d7c1dcbf3d3344cf34e1b96f03721c_4dcebdf2_2048" src="https://github.com/user-attachments/assets/d68aef1a-1dc4-4106-896f-7581c9e82d2e" />
+<img width="150" height="20" alt="tumblr_b9d7c1dcbf3d3344cf34e1b96f03721c_4dcebdf2_2048" src="https://github.com/user-attachments/assets/d68aef1a-1dc4-4106-896f-7581c9e82d2e" />
 <img width="150" height="20" alt="tumblr_853d1b8131a2e5781a2b348113139668_d1504915_640" src="https://github.com/user-attachments/assets/8ac4e842-64e7-46ad-8d42-9e27ee7b147b" />
