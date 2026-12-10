@@ -101,4 +101,7 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 <img width="1558" height="383" alt="glitter-06ij3yx3kn5" src="https://github.com/user-attachments/assets/c03c83d2-53d5-4331-a6db-2683c1f1e115" />
 </p>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=5324ff&interchange=false&profanity=false&hide_remaster=false&bar_color=ff29c6&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&redirect=true)
+<p align="center">
+
+  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=5324ff&interchange=false&profanity=false&hide_remaster=false&bar_color=ff29c6&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&redirect=true)
+</p>
