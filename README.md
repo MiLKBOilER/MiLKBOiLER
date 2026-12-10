@@ -81,4 +81,11 @@
 <img width="150" height="20" alt="tumblr_be9725eadff697ce400b9af5029b54d9_40dd5f8a_250" src="https://github.com/user-attachments/assets/c3df24e1-6ba3-464b-8a3b-197bccbeaf42" />
 <img width="2000" height="205" alt="20638" src="https://github.com/user-attachments/assets/e1447616-d074-45d1-b079-a890bcab840d" />
 
+<p align="center">
+<details>
+<summary><img width="80" height="45" alt="glitter-006tt1uxxe3" src="https://github.com/user-attachments/assets/07cac95d-824d-4e52-8029-71b83e9d6e77" />
+</summary>
+
+</details>
+</p>
 
