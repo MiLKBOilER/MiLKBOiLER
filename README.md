@@ -83,9 +83,8 @@
 
 <p align="center">
 <details>
-<summary><img width="80" height="45" alt="glitter-006tt1uxxe3" src="https://github.com/user-attachments/assets/07cac95d-824d-4e52-8029-71b83e9d6e77" />
+<summary> <img width="248" height="54" alt="17h4gresmjd" src="https://github.com/user-attachments/assets/652209ca-be95-4923-8643-85f740218e32" />
 </summary>
-
-</details>
+</details> gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout, twisted astro, ron(animal hospital), renard (lapfox trax / halley labs)
 </p>
 
