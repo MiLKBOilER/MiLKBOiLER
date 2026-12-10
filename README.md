@@ -91,7 +91,7 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 
 <p align="center">
 <details>
-<summary><img width="338" height="53" alt="glitter-144yqylkggs" src="https://github.com/user-attachments/assets/d230ddd1-406f-4005-9809-6e9605888518" />
+<summary><img width="291" height="50" alt="glitter-02k5ug9o36y" src="https://github.com/user-attachments/assets/422cc842-fc44-4db4-9321-d4807fb462ec" />
 </summary>
 4LUNG, looey, party noob, chainsmoker cat/yanineko,shadow the hedgehog,prochan, brigitte(ginger snaps), johnny (hotel transylvania)
 </details>
