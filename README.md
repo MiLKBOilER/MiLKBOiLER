@@ -98,6 +98,6 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 </p>
 
 <p align="center">
-<img width="430" height="139" alt="glitter-0k3nxdexuf4" src="https://github.com/user-attachments/assets/3693023c-4725-48c3-9165-a17530a33100" />
+<img width="1558" height="383" alt="glitter-06ij3yx3kn5" src="https://github.com/user-attachments/assets/c03c83d2-53d5-4331-a6db-2683c1f1e115" />
 </p>
 
