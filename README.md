@@ -66,3 +66,5 @@
 <img width="150" height="20" alt="blinkiesCafe-us" src="https://github.com/user-attachments/assets/663f5947-682e-4e34-affb-246e31adcaf6" />
 <img width="150" height="20" alt="blinkiesCafe-aL" src="https://github.com/user-attachments/assets/f4e1d248-cea7-4567-9776-1c653ad6b1e9" />
 <img width="150" height="20" alt="blinkiesCafe-kb" src="https://github.com/user-attachments/assets/f7f862f8-ecdb-4a30-9efc-54b5b7b021bc" />
+<img width="150" height="20" alt="blinkiesCafe-lM" src="https://github.com/user-attachments/assets/a595dc8c-05db-4a90-b860-e780906b14db" />
+<img width="150" height="20" alt="blinkiesCafe-qG" src="https://github.com/user-attachments/assets/fb5dbd56-25ab-42fa-9c6c-43ebea7113c0" />
