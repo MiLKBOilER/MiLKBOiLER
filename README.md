@@ -96,13 +96,11 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 </details>
 </p>
 
+'' BYI i am very slow when it comes to social cues,questions, ect. i also lack empathy most of the time and have very very severe mood swings that may make me distant or leave,, i am bad at texting and that has gotten worse over the years please interact with caution
+
 <p align="center">
 <img width="1558" height="383" alt="glitter-06ij3yx3kn5" src="https://github.com/user-attachments/assets/c03c83d2-53d5-4331-a6db-2683c1f1e115" />
 </p>
-
-'' BYI i am very slow when it comes to social cues,questions, ect. i also lack empathy most of the time and have very very severe mood swings that may make me distant or leave,, i am bad at texting and that has gotten worse over the years please interact with caution
-
-
 
 <p align="center">
 
