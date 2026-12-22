@@ -98,6 +98,12 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 
 '' BYI i have very severe ocd and semi severe autism (diagnosed !!)  , i am also very slow when it comes to social cues,questions, ect. i also lack empathy most of the time and have very very severe mood swings that may make me distant or leave,, i am bad at texting and that has gotten worse over the years please interact with caution I AM ALSO VERY BAD AT EXPLAINING THINGS !!!! i may rely on others to explain for me 
 
+<img width="355" height="353" alt="Screenshot 2026-12-22 8 13 33 PM" src="https://github.com/user-attachments/assets/deb29b2c-318b-4c06-b6d3-6fa0db57ac03" />  <img width="208" height="284" alt="pony-town-pr0-chan ! KIN , , l8 resp_iwc-dance move 1-blinking-padded-toy31-4x" src="https://github.com/user-attachments/assets/b0df9e70-5d71-45b0-8ded-1af9db6cb13b" /> <img width="196" height="236" alt="pony-town-MiLKBOilER on github s-ata AFK-dance-3-blinking-padded-4x" src="https://github.com/user-attachments/assets/aedddd0b-d5c8-48af-811c-4f1157253e27" />
+
+
+
+
+
 <p align="center">
 <img width="1558" height="383" alt="glitter-06ij3yx3kn5" src="https://github.com/user-attachments/assets/c03c83d2-53d5-4331-a6db-2683c1f1e115" />
 </p>
