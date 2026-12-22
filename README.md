@@ -97,11 +97,8 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 </p>
 
 '' BYI i have very severe ocd and semi severe autism (diagnosed !!)  , i am also very slow when it comes to social cues,questions, ect. i also lack empathy most of the time and have very very severe mood swings that may make me distant or leave,, i am bad at texting and that has gotten worse over the years please interact with caution I AM ALSO VERY BAD AT EXPLAINING THINGS !!!! i may rely on others to explain for me 
+<img width="184" height="248" alt="pony-town-me irl !! TMIRB, kin_comf C+H-dance-3-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/36d41a3b-82e7-4591-8c14-79d3d4433a31" /><img width="204" height="260" alt="pony-town-pr0-chan ! KIN , , l8 resp_iwc-dance-2-blinking-padded-toy31-4x" src="https://github.com/user-attachments/assets/c17d1e65-5100-43fe-b180-0c0fc5f5665e" /><img width="196" height="236" alt="pony-town-MiLKBOilER on github s-ata AFK-dance-3-blinking-padded-4x" src="https://github.com/user-attachments/assets/78da4a86-3f73-4934-9d7a-3a7f56588e51" />
 
-<p align="left">
-<img width="184" height="248" alt="pony-town-me irl !! TMIRB, kin_comf C+H-dance-3-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/26834b97-406d-488e-981f-7e71b86f351e" /> </p> <p align="right">
-<img width="184" height="254" alt="pony-town-pr0-chan ! KIN , , l8 resp_iwc-dance move 1-blinking-padded-toy31-4x" src="https://github.com/user-attachments/assets/b0df9e70-5d71-45b0-8ded-1af9db6cb13b" /> </p> <p align="center">
-<img width="184" height="248" alt="pony-town-MiLKBOilER on github s-ata AFK-dance-3-blinking-padded-4x" src="https://github.com/user-attachments/assets/aedddd0b-d5c8-48af-811c-4f1157253e27" /> </p>
 
 
 
