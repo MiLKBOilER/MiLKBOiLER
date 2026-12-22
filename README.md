@@ -102,7 +102,7 @@ gourdy, neon green(from the game neon white), dessa, glisten, berry beast sprout
 
 <img width="184" height="248" alt="pony-town-me irl !! TMIRB, kin_comf C+H-dance-3-blinking-padded-toy440-4x" src="https://github.com/user-attachments/assets/36d41a3b-82e7-4591-8c14-79d3d4433a31" /><img width="204" height="260" alt="pony-town-pr0-chan ! KIN , , l8 resp_iwc-dance-2-blinking-padded-toy31-4x" src="https://github.com/user-attachments/assets/c17d1e65-5100-43fe-b180-0c0fc5f5665e" /><img width="196" height="236" alt="pony-town-MiLKBOilER on github s-ata AFK-dance-3-blinking-padded-4x" src="https://github.com/user-attachments/assets/78da4a86-3f73-4934-9d7a-3a7f56588e51" />
 
-travis(TMIRB) , , , ^^ , , , pro chan , , ,  ^^  , , , 4-LUNG , , , ^^ , , ,
+   travis(TMIRB) , , , ^^ , , , pro chan , , ,  ^^  , , , 4-LUNG , , , ^^ , , ,
 
 usually these skins ! do not copy or take inspo
 
