@@ -119,6 +119,9 @@ usually these skins ! do not copy or take inspo
 </p>
 <img width="400" height="53" alt="tumblr_f7e2d64b648da20d421f6bfdeab317df_25593762_400" src="https://github.com/user-attachments/assets/074a74c4-fbf5-48fc-83d7-98942a3d011a" />
 
+
+
+
 <img width="400" height="133" alt="tumblr_18f0e4cac3d571df42bf7fddbaa65702_65ebb687_400 (1)" src="https://github.com/user-attachments/assets/dea951bb-375c-40e6-9e30-fdb296f36905" />
 
 
