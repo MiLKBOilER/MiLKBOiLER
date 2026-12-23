@@ -118,10 +118,10 @@ usually these skins ! do not copy or take inspo
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=5324ff&interchange=false&profanity=false&hide_remaster=false&bar_color=ff29c6&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&redirect=true)
 </p>
 <img width="400" height="53" alt="tumblr_f7e2d64b648da20d421f6bfdeab317df_25593762_400" src="https://github.com/user-attachments/assets/074a74c4-fbf5-48fc-83d7-98942a3d011a" />
-
-
-
-
+<3
+<3
+<3
+<3
 <img width="400" height="133" alt="tumblr_18f0e4cac3d571df42bf7fddbaa65702_65ebb687_400 (1)" src="https://github.com/user-attachments/assets/dea951bb-375c-40e6-9e30-fdb296f36905" />
 
 
