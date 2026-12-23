@@ -118,8 +118,6 @@ usually these skins ! do not copy or take inspo
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&cover_image=true&theme=novatorem&show_offline=false&background_color=5324ff&interchange=false&profanity=false&hide_remaster=false&bar_color=ff29c6&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31dzv44a6gxz3ggdu5c4ka4jgphu&redirect=true)
 </p>
 <img width="400" height="53" alt="tumblr_f7e2d64b648da20d421f6bfdeab317df_25593762_400" src="https://github.com/user-attachments/assets/074a74c4-fbf5-48fc-83d7-98942a3d011a" />
-<img width="100" height="100" alt="tumblr_220219fbfe52de737cafdf1ce20ddbd4_175de4fd_100" src="https://github.com/user-attachments/assets/d76178a5-9bb2-485f-afa6-5ca0198bc3a4" /> <img width="151" height="100" alt="tumblr_93579dbeb6a31ad22cd0fd0ebd7fd077_ae1ba5fe_1280" src="https://github.com/user-attachments/assets/1749605b-f866-4c24-a2be-4ec5e0999ac9" />
-<img width="400" height="133" alt="tumblr_18f0e4cac3d571df42bf7fddbaa65702_65ebb687_400 (1)" src="https://github.com/user-attachments/assets/dd02ee0b-5285-4c3c-8d90-2f9d2a6fa51c" /> <img width="100" height="57" alt="tumblr_90ae76278dd0556830e2c83d53d0525a_6e03bf16_100" src="https://github.com/user-attachments/assets/aacd16d9-1117-4836-8326-cef5890205b8" /> <img width="100" height="100" alt="tumblr_c10a1e100da6de1ec7fa6227f4f72d86_eff8c7bb_100" src="https://github.com/user-attachments/assets/cb67d745-a446-4ed6-9ed0-ffb03e017867" /> <img width="100" height="100" alt="tumblr_1e47514064ba3d33ea64986b71047c30_119741a0_100" src="https://github.com/user-attachments/assets/b08fa7fb-417e-4678-be83-38906589775d" />
 
 
 
