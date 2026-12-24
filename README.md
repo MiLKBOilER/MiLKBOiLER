@@ -25,8 +25,6 @@
 <img width="150" height="20" alt="tumblr_e7423a8afe847f6f183d424a1af8a527_8555b8e0_1280" src="https://github.com/user-attachments/assets/5f70a4a7-cf26-4997-8bad-3a2445b4461f" />
 <img width="150" height="20" alt="tumblr_4565e3db0180219697303f76d84f0d3c_ba0e2e45_1280" src="https://github.com/user-attachments/assets/b05f7d46-511f-4ade-a6c0-ea62f6a418db" />
 <img width="150" height="20" alt="tumblr_9d2410ee03ace484e3e8e28057688e6f_fd009cff_250" src="https://github.com/user-attachments/assets/aeb92721-1147-4d0b-9bd4-5e94fb5760c7" />
-<img width="150" height="20" alt="tumblr_591c6e654f78526119b6adb4ec6bdece_f22c2233_250" src="https://github.com/user-attachments/assets/26c8e96f-ea00-4e20-91cf-20b032fb2d2a" />
-<img width="150" height="20" alt="tumblr_82bd0f11071fc3b556934690b38b65bd_eaa26ff4_250" src="https://github.com/user-attachments/assets/d1d50c86-189b-4531-86a4-4e3952fe8d11" />
 <img width="150" height="20" alt="machine-girl-02" src="https://github.com/user-attachments/assets/e1243dde-6c23-451f-8fc3-fcdeee590325" />
 <img width="150" height="20" alt="tumblr_66a829c1ade1885b29768688a5152ddd_f46bb317_250" src="https://github.com/user-attachments/assets/97001508-bd96-45af-b047-4ac68ed9fdf5" />
 <img width="150" height="20" alt="2677045_ba5f5" src="https://github.com/user-attachments/assets/0a1b9706-004e-4b2c-89ca-87e08d4d5176" />
